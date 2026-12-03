@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+addopts = ["-v", "-ra", "--strict-markers", "--strict-config"]
+
+testpaths = "tests"
+
+markers = ["smoke: smoke test suite"]
+
